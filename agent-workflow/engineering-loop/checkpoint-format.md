@@ -15,4 +15,20 @@ On resume compare claims with the actual project, approval, plan, branch/diff, w
 
 Legacy checkpoints: reconstruct work/gate mappings from the approved plan and actual evidence; do not invent completed states. If an existing single-scope plan has no review gates, map its existing review scope and counters to one final gate GF, preserving targets, approval, findings, and totals. If a multi-stage plan lacks unambiguous mappings, stop and request clarification or a revised approved plan. Under the former three-review format, preserve the historical count as GF's lifetime and task cumulative count; 0 or 1 may continue in the initial cycle, while 2 or 3 exhausts it and requires an explicit new-cycle request. Preserve old fields as historical evidence until migration is reconciled; never gain budget through migration.
 
-A blocked/paused task remains until resumed or explicitly cancelled. At completion/cancellation delete only its task directory according to workflow cleanup rules; checkpoints and temporary evidence must never be tracked or staged.
+A blocked/paused task remains until resumed or explicitly cancelled. At completion/cancellation persist and verify terminal evidence, safely delete only its task directory, verify absence, and only then issue the final successful closure reply according to workflow cleanup rules; checkpoints and temporary evidence must never be tracked or staged.
+
+## Delegation and documentation evidence
+
+For each role dispatch record requested/actual predefined role, assigned work/gate scope, actual invocation/agent identifier and result reference, outcome, and provenance of inputs/checks. If an identifier is unavailable, say so and retain the available invocation evidence; do not invent verified delegation. Failed handoffs record role/phase, available error evidence, confirmed cause or UNKNOWN, affected work, and exact recovery condition.
+
+Record any explicit substitution authorization with task, role, bounded scope, user message/source, and resulting work provenance. Normal approval/continuation is not authorization. A substituted review is not independent PASS. Resume rechecks permission and invocation evidence without inventing historical independence or changing budgets.
+
+Point to the approved plan's documentation-impact mapping and the actual-change reconciliation, dispositions, validation evidence, and unresolved gaps. Do not duplicate long tables in the checkpoint. Preserve exact approved plan bytes.
+
+## Terminal intent and cleanup
+
+Before removal persist and re-read a terminal COMPLETE/CANCELLED checkpoint as required by workflow.md. Record Terminal intent and source/evidence; Acceptance or cancellation evidence; Cleanup status: PENDING | FAILED; canonical root/task identity; necessary final report data; actual failure and recovery action when applicable. A terminal phase does not mean cleanup succeeded; successful removal leaves no checkpoint.
+
+For partial deletion preserve the surviving checkpoint or, only after rechecking path/link safety and captured terminal evidence, recreate a minimal checkpoint at the same safe task path. Preserve historical approval/work/gate/cycle/count/finding evidence and report data; mark deleted references unavailable. If state cannot be safely written/re-read or evidence is missing, report the exact path and manual recovery requirement instead of promising automatic resume. A cleanup-only resume never grants a new review cycle.
+
+For legacy state, absent delegation, authorization, documentation, or terminal fields mean unknown/unverified, not permission, completed evidence, or a new budget. Reconcile from actual records; missing acceptance-critical information blocks its dependent transition. Startup cleanup requires trusted terminal evidence as well as matching valid IDs and explicit terminal phase. Leave ambiguous legacy state untouched until reconciled.
