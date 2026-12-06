@@ -280,6 +280,18 @@ The handover is a **reading guide**, while `checkpoint.md` is the workflow's sta
 
 ## 9. Work items, staged tests, and review gates
 
+### Scalable, adaptive, and reliable results
+
+Every task considers these three qualities together, at a depth appropriate to the change. Planner defines applicable scenarios, observable targets, tradeoffs, and validation; Coder implements and validates them incrementally; Reviewer independently checks the actual result and evidence. A quality with no impact on the task gets a concrete reason rather than silently disappearing from the plan.
+
+- **Scalable:** meets the agreed behavior and performance as relevant workload/data grows within stated capacity and resource limits.
+- **Adaptive:** supports identified requirement, configuration, integration, or environment changes with appropriate boundaries and compatibility. It does not imply automatic runtime adaptation unless you request that behavior.
+- **Reliable:** preserves required correctness and availability through relevant failures and recovery, with explicit integrity and recovery expectations.
+
+You can supply expected workload, change scenarios, or recovery needs in your request. If a material target is unknown, Planner resolves it or proposes a bounded investigation before dependent work. The final evidence states what was checked and under which conditions; small changes do not automatically need distributed infrastructure, plugin systems, load tests, or fault injection. Required unsupported claims prevent acceptance. The detailed shared contract lives in [work-plan.md](engineering-loop/work-plan.md); existing phases and the maximum-two-review rule remain unchanged.
+
+### Work decomposition and review
+
 The same rules apply to any task domain. Planner decomposes the complete confirmed scope before approval, deeply enough that Coder does not have to guess important requirements or design choices. Each work item has a stable ID, purpose, observable result, dependencies, necessary decisions, acceptance mapping, and validation method with expected results. Small changes can have a single item; larger changes may group several items into milestones. Routine function names and internal variables do not need their own tasks.
 
 Planner selects a review schedule and explains it in the plan:
