@@ -290,6 +290,16 @@ Every task considers these three qualities together, at a depth appropriate to t
 
 You can supply expected workload, change scenarios, or recovery needs in your request. If a material target is unknown, Planner resolves it or proposes a bounded investigation before dependent work. The final evidence states what was checked and under which conditions; small changes do not automatically need distributed infrastructure, plugin systems, load tests, or fault injection. Required unsupported claims prevent acceptance. The detailed shared contract lives in [work-plan.md](engineering-loop/work-plan.md); existing phases and the maximum-two-review rule remain unchanged.
 
+### Context and evidence efficiency
+
+The workflow aims to reduce rework before reducing repeated reading or output; savings depend on the task and are not guaranteed. Scoped briefs point to the complete approved plan and relevant work, dependencies and shared constraints, including scalable/adaptive/reliable criteria. They do not replace the plan or excuse missed cross-cutting effects.
+
+A new gate or independent implementation/fix scope normally gets a fresh Coder. An immediate small correction in the same scope may reuse it. Planner can continue small revisions; each gate starts with a fresh independent Reviewer and may reuse that Reviewer for its second assessment. There is no fixed one-hour cache rule. Agent changes never reset review budgets.
+
+Planner checks consequential assumptions early. Revisions may be transferred as exact patches, but Planner confirms the complete assembled candidate and you approve that full version. Only harmless clarifications can be recorded separately; changing expected outcomes or acceptance requires a new version and standalone PLAN_APPROVED.
+
+Before review, the Orchestrator checks evidence readiness and pins the actual target, including relevant untracked files. Roles reuse valid results and use concise reports with evidence paths, expanding underlying evidence when needed. The second review focuses first on corrections but still checks the complete relevant gate change and regressions; GF retains whole-task and documentation checks. Reports identify executor/environment, tested conditions, failures/skips and limits. These optimizations do not weaken approval, independent review, documentation completeness, the two-review limit, Git safety or terminal cleanup.
+
 ### Work decomposition and review
 
 The same rules apply to any task domain. Planner decomposes the complete confirmed scope before approval, deeply enough that Coder does not have to guess important requirements or design choices. Each work item has a stable ID, purpose, observable result, dependencies, necessary decisions, acceptance mapping, and validation method with expected results. Small changes can have a single item; larger changes may group several items into milestones. Routine function names and internal variables do not need their own tasks.

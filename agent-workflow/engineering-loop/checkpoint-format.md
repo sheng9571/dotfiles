@@ -25,6 +25,12 @@ Record any explicit substitution authorization with task, role, bounded scope, u
 
 Point to the approved plan's documentation-impact mapping and the actual-change reconciliation, dispositions, validation evidence, and unresolved gaps. Do not duplicate long tables in the checkpoint. Preserve exact approved plan bytes.
 
+## Concise continuation records
+
+Link scoped dispatch briefs, complete immutable plan, current evidence summaries, and stable target manifests rather than duplicating them. Record agent new/reused identity and scope, executor/environment and output ownership when relevant, and evidence invalidation reasons. For nonmaterial clarifications, reference affected IDs, evidence, author/time, and rationale; changed acceptance still requires a new approved plan. Do not add mandatory token estimates or cache timers.
+
+The checkpoint is authoritative for workflow state, not proof of implementation behavior. On resume verify actual files, contracts, approval and evidence; summaries cannot resolve contradictions by themselves. Work-item saves do not mean VERIFIED until required checks support the claim. Agent replacement and evidence reuse preserve all review counters.
+
 ## Terminal intent and cleanup
 
 Before removal persist and re-read a terminal COMPLETE/CANCELLED checkpoint as required by workflow.md. Record Terminal intent and source/evidence; Acceptance or cancellation evidence; Cleanup status: PENDING | FAILED; canonical root/task identity; necessary final report data; actual failure and recovery action when applicable. A terminal phase does not mean cleanup succeeded; successful removal leaves no checkpoint.
