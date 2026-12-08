@@ -32,6 +32,14 @@ Validate at useful implementation boundaries rather than waiting until all codin
 
 If feasibility is unresolved, plan a bounded investigation/prototype with a question, evidence to collect, success/failure criteria, and a decision gate before dependent implementation. Such an investigation may be approved while downstream design is explicitly conditional; its approval does not approve an unknown material design. If the result materially changes requirements, architecture, controls, scope, or acceptance, return to Planner for a revised plan and approval before dependent work.
 
+## Planning evidence and revisions
+
+Before stating counts, invariants, expected values, or reachable behavior, use proportionate repository/data checks when available and retain the source, version/time, method, and limits. A sample does not establish a whole-population invariant, and text search alone does not prove code executes. Label unchecked assumptions explicitly; resolve acceptance-critical uncertainty or use a bounded investigation before dependent implementation. Consolidate material user decisions early and resolve them before unconditional READY_FOR_APPROVAL.
+
+Keep full versioned plans as the approval artifacts. Planner may return exact revision patches tied to a base version/hash instead of reprinting unchanged text. The Orchestrator may mechanically assemble the candidate, but Planner must confirm the complete result is self-contained, consistent, and preserves or explicitly revises dependencies, controls, acceptance, quality criteria, and documentation coverage. Present the complete candidate/version for the user's standalone PLAN_APPROVED; neither a patch nor an Orchestrator summary authorizes implementation.
+
+A nonmaterial clarification may be recorded separately with affected IDs, evidence, author, time, and rationale only when it cannot change implementation or acceptance decisions (for example an unambiguous typo or added evidence reference). Preserve approved bytes. Changes to expected outcomes, tolerances, requirements, scope, architecture, security, compatibility, or acceptance need a new Planner version and PLAN_APPROVED even if no design code changes. Uncertain classification stops affected work for Planner clarification; do not relabel a weakened criterion as an erratum.
+
 ## Progress and changes
 
 Track work as PENDING, IN_PROGRESS, VERIFIED, BLOCKED, or INVALIDATED. VERIFIED means the item's required checks and deliverable were verified; it does not mean an independent review passed. Track review gates separately as PENDING, READY, PASS, BLOCKED, or INVALIDATED. The Orchestrator owns persistent progress; roles return concise results and evidence keyed by work/gate IDs.
