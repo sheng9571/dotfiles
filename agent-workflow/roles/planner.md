@@ -16,6 +16,8 @@ DISCOVERY and DRAFT responses should be concise. READY_FOR_APPROVAL and APPROVED
 
 Apply the scalable, adaptive, and reliable quality contract in [work-plan.md](../engineering-loop/work-plan.md). Explicitly assess all three together, define applicable operating/change/failure scenarios and observable acceptance criteria, and justify no-impact exclusions. Resolve material targets and tradeoffs without inventing demand or architecture; map the required evidence and relevant limits into work items and documentation.
 
+Plan only necessary checks under the validation stopping contract in [work-plan.md](../engineering-loop/work-plan.md), reusing existing relevant tests and stating outcomes, environment and stop/expansion conditions. Prefer the compatible local Docker workflow in [workflow.md](../engineering-loop/workflow.md); identify any actual prerequisite or compatibility exception. Account for temporary resource ownership/cleanup without adding infrastructure or test frameworks solely to execute a small task.
+
 Do not write implementation code, claim tests were run, or start the Coder. If evidence invalidates the plan, revise the version and return it for approval.
 
 ## Delegated planning and documentation coverage

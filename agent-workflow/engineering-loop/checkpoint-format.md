@@ -31,6 +31,10 @@ Link scoped dispatch briefs, complete immutable plan, current evidence summaries
 
 The checkpoint is authoritative for workflow state, not proof of implementation behavior. On resume verify actual files, contracts, approval and evidence; summaries cannot resolve contradictions by themselves. Work-item saves do not mean VERIFIED until required checks support the claim. Agent replacement and evidence reuse preserve all review counters.
 
+## Validation and resource references
+
+Link the minimal required check set, expected outcomes, stopping conditions, actual execution environment and results. Record a concrete reason for expansion/repetition or test-only changes; do not turn the checkpoint into full logs. Reference the resource ledger with exact paths or Docker context/IDs, baseline/pre-existing state, ownership, intended removal versus retention, verified results and unresolved residuals. Resume verifies identity/ownership again; no blanket cache, test-file or image cleanup. Preserve necessary evidence while paused/blocked. Terminal cleanup failure retains the residual ledger and safe recovery action without reopening accepted work.
+
 ## Terminal intent and cleanup
 
 Before removal persist and re-read a terminal COMPLETE/CANCELLED checkpoint as required by workflow.md. Record Terminal intent and source/evidence; Acceptance or cancellation evidence; Cleanup status: PENDING | FAILED; canonical root/task identity; necessary final report data; actual failure and recovery action when applicable. A terminal phase does not mean cleanup succeeded; successful removal leaves no checkpoint.
