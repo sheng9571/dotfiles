@@ -18,6 +18,8 @@ Apply the scalable, adaptive, and reliable quality contract in [work-plan.md](..
 
 Plan only necessary checks under the validation stopping contract in [work-plan.md](../engineering-loop/work-plan.md), reusing existing relevant tests and stating outcomes, environment and stop/expansion conditions. Prefer the compatible local Docker workflow in [workflow.md](../engineering-loop/workflow.md); identify any actual prerequisite or compatibility exception. Account for temporary resource ownership/cleanup without adding infrastructure or test frameworks solely to execute a small task.
 
+For new standalone/manual test helpers, apply the portable-script contract in [work-plan.md](../engineering-loop/work-plan.md): default to Python standard library, justify dependencies/language exceptions, and specify practical minimum runtime, execution instructions and proportionate compatibility evidence. Preserve existing project test tooling and avoid an unnecessary version matrix.
+
 Do not write implementation code, claim tests were run, or start the Coder. If evidence invalidates the plan, revise the version and return it for approval.
 
 ## Delegated planning and documentation coverage
